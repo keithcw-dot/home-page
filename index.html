@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Keith &mdash; Multi, Multimedia Designer</title>
   <link rel="icon" type="image/png" href="images/multimedia_0.png">
   <meta name="description" content="Keith — multi, multimedia designer. 2D, 3D, and stage-prop fabrication.">
   <meta property="og:title" content="Keith — Multi, multimedia designer">
   <meta property="og:description" content="Multi, multimedia designer with a difficult time sitting still. 2D, 3D, and stage-prop fabrication.">
-  <meta property="og:image" content="images/header-01.png">
+  <meta property="og:image" content="https://wezwick.com/images/header-01.png">
+  <meta property="og:url" content="https://wezwick.com/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <style>
@@ -509,11 +510,7 @@
         <p style="line-height:1.6; margin-bottom:10px;">"Multi, multimedia" isn't a redundancy — it's a job description. The work moves between print, screen, and physical fabrication depending on what the project actually needs. This has made focus difficult and the toolkit unusually wide.</p>
         <div class="section-head">Tools of the Trade</div>
         <p style="line-height:1.6; margin-bottom:10px;">Cinema 4D for 3D. Adobe for most everything flat. Barge contact cement and X-Acto blades for things that need to exist in a room. Other tools as required, none particularly precious about it.</p>
-        <div class="section-head">Elsewhere</div>
-        <ul class="link-list">
-          <li><a href="#">GitHub</a> <em style="color:#888888; font-size:10px;">[add real URL]</em></li>
-          <li><a href="mailto:"><em>[add real email]</em></a></li>
-        </ul>
+        <p style="margin-top:5px;"><a href="#contact">Get in touch &raquo;</a></p>
       </div>
 
       <!-- ═══════ 2D PANEL ═══════ -->
@@ -575,9 +572,8 @@
         <div class="section-head">Contact</div>
         <p style="line-height:1.6; margin-bottom:8px;">Best way to reach me:</p>
         <ul class="link-list">
-          <li><a href="mailto:"><em>[add real email]</em></a></li>
-          <li><a href="#">GitHub</a> <em style="color:#888888; font-size:10px;">[add real URL]</em></li>
-          <li><a href="#">LinkedIn</a> <em style="color:#888888; font-size:10px;">[add real URL]</em></li>
+          <!-- TODO(Keith): put the email address you want public in BOTH places below -->
+          <li>Email: <a href="mailto:EMAIL_GOES_HERE">EMAIL_GOES_HERE</a></li>
         </ul>
       </div>
 
@@ -713,7 +709,7 @@
   function renderGrid(medium, list) {
     var el = document.getElementById(GRIDS[medium]);
     if (!el) return;
-    if (!list.length) { el.innerHTML = '<div style="color:#666;font-style:italic;">No projects yet.</div>'; return; }
+    if (!list.length) { el.innerHTML = '<div style="color:#666;font-style:italic;">More coming soon.</div>'; return; }
     el.innerHTML = list.map(function(p) {
       return '<div class="project-card">' +
         thumbHtml(p) +
